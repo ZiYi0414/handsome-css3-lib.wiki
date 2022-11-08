@@ -1,5 +1,7 @@
-Welcome to the handsome-css3-lib wiki!
-Git Commit 
+# Welcome to the handsome-css3-lib wiki!
+
+
+## Git Commit 
 大致分为三个部分(使用空行分割):
 1. 标题行: 必填, 描述主要修改类型和内容
 2. 主题内容: 描述为什么修改, 做了什么样的修改, 以及开发的思路等等
