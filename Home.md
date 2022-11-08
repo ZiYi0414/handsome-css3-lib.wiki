@@ -6,9 +6,11 @@
 1. 标题行: 必填, 描述主要修改类型和内容
 2. 主题内容: 描述为什么修改, 做了什么样的修改, 以及开发的思路等等
 3. 页脚注释: 放 Breaking Changes 或 Closed Issues
-样例：fix(xxx.jsx):   fixed  xxx.jsx table have no unique key.
+样例：
+fix(xxx.jsx):   fixed  xxx.jsx table have no unique key.
 Type (socpe) :   ... Message 
-Type
+
+## Type
 commit 的类型：
 - feat: 新功能、新特性
 - fix: 修改 bug
